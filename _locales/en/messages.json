@@ -1,0 +1,34 @@
+{
+  "menu_play": {
+    "message": "Play",
+    "description": "Label for the main menu play button."
+  },
+  "menu_options": {
+    "message": "Options",
+    "description": "Label for the main menu options button."
+  },
+  "menu_quit": {
+    "message": "Quit",
+    "description": "Label for the main menu quit button."
+  },
+  "hud_score": {
+    "message": "Score: $score$",
+    "description": "HUD score label showing the current score.",
+    "placeholders": {
+      "score": {
+        "content": "$score$",
+        "example": "123"
+      }
+    }
+  },
+  "hud_coins": {
+    "message": "Coins: $coins$",
+    "description": "HUD coin counter showing the current coin total.",
+    "placeholders": {
+      "coins": {
+        "content": "$coins$",
+        "example": "42"
+      }
+    }
+  }
+}

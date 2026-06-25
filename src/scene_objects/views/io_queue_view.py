@@ -1,6 +1,7 @@
 import pygame
 
 from engine.drawable import Drawable
+from text_cache import TEXT_CACHE
 from ui.color import Color
 from ui.fonts import FONT_SECONDARY_XXSMALL
 
@@ -20,8 +21,13 @@ class IoQueueView(Drawable):
 
     def draw(self, surface):
         color = Color.TEAL if self._io_queue.display_blink_color else Color.WHITE
-        pygame.draw.rect(surface, color, pygame.Rect(
-            self._x, self._y, self.width, self.height))
-        text_surface = FONT_SECONDARY_XXSMALL.render(
-            'I/O EVENTS (' + str(self._io_queue.event_count) + ')', False, Color.BLACK)
+        pygame.draw.rect(
+            surface, color, pygame.Rect(self._x, self._y, self.width, self.height)
+        )
+        text_surface = TEXT_CACHE.render(
+            FONT_SECONDARY_XXSMALL,
+            "I/O EVENTS (" + str(self._io_queue.event_count) + ")",
+            Color.BLACK,
+            False,
+        )
         surface.blit(text_surface, (self._x + 20, self._y + 10))

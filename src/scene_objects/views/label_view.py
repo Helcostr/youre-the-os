@@ -1,4 +1,5 @@
 from engine.drawable import Drawable
+from text_cache import TEXT_CACHE
 from ui.color import Color
 from ui.fonts import FONT_PRIMARY_MEDIUM
 
@@ -19,4 +20,7 @@ class LabelView(Drawable):
         return _font.size(self._label.text)[1]
 
     def draw(self, surface):
-        surface.blit(_font.render(self._label.text, False, Color.WHITE), (self.x, self.y))
+        surface.blit(
+            TEXT_CACHE.render(_font, self._label.text, Color.WHITE, False),
+            (self.x, self.y),
+        )
