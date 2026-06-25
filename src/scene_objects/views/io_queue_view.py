@@ -1,6 +1,7 @@
 import pygame
 
 from engine.drawable import Drawable
+from i18n import I18N_INSTANCE
 from text_cache import TEXT_CACHE
 from ui.color import Color
 from ui.fonts import FONT_SECONDARY_XXSMALL
@@ -26,7 +27,7 @@ class IoQueueView(Drawable):
         )
         text_surface = TEXT_CACHE.render(
             FONT_SECONDARY_XXSMALL,
-            "I/O EVENTS (" + str(self._io_queue.event_count) + ")",
+            I18N_INSTANCE.t("hud_io_events", count=self._io_queue.event_count),
             Color.BLACK,
             False,
         )

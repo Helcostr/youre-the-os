@@ -11,6 +11,240 @@
     "message": "Quit",
     "description": "Label for the main menu quit button."
   },
+  "menu_how_to_play": {
+    "message": "How to Play",
+    "description": "Label for the main menu help button."
+  },
+  "menu_hotkeys": {
+    "message": "Hotkeys",
+    "description": "Label for the main menu hotkeys button."
+  },
+  "menu_about": {
+    "message": "About",
+    "description": "Label for the main menu about button."
+  },
+  "menu_custom": {
+    "message": "Custom",
+    "description": "Label for the custom difficulty option."
+  },
+  "menu_start": {
+    "message": "Start",
+    "description": "Label for the custom settings start button."
+  },
+  "menu_cancel": {
+    "message": "Cancel",
+    "description": "Label for the custom settings cancel button."
+  },
+  "menu_close": {
+    "message": "Close",
+    "description": "Label for modal close buttons."
+  },
+  "menu_play_again": {
+    "message": "Play Again",
+    "description": "Label for the game over restart button."
+  },
+  "menu_main_menu": {
+    "message": "Main Menu",
+    "description": "Label for the game over return-to-menu button."
+  },
+  "menu_restart_game": {
+    "message": "Restart Game",
+    "description": "Label for the in-game menu restart button."
+  },
+  "menu_return_to_main_menu": {
+    "message": "Return to Main Menu",
+    "description": "Label for the in-game menu return button."
+  },
+  "menu_select_difficulty": {
+    "message": "Select Difficulty:",
+    "description": "Label shown above the main menu difficulty selector."
+  },
+  "menu_difficulty": {
+    "message": "Difficulty: $name$",
+    "description": "Stage title prefix showing the selected difficulty name.",
+    "placeholders": {
+      "name": {
+        "content": "$name$",
+        "example": "EASY"
+      }
+    }
+  },
+  "about_version": {
+    "message": "Version $version$",
+    "description": "About dialog version line.",
+    "placeholders": {
+      "version": {
+        "content": "$version$",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "about_copyright": {
+    "message": "© $year$ Pier-Luc Brault",
+    "description": "About dialog copyright line.",
+    "placeholders": {
+      "year": {
+        "content": "$year$",
+        "example": "2023"
+      }
+    }
+  },
+  "about_license_text": {
+    "message": "This game is published under the GNU General Public License Version 3.",
+    "description": "About dialog license sentence."
+  },
+  "about_license_url": {
+    "message": "<https://www.gnu.org/licenses/gpl-3.0.html>",
+    "description": "About dialog GPL URL."
+  },
+  "about_asset_credits_title": {
+    "message": "Asset Credits and Licenses:",
+    "description": "About dialog asset credits heading."
+  },
+  "about_asset_icon": {
+    "message": "Game icon/logo: original image by Muhammat Sukirman (CC BY 3.0).",
+    "description": "About dialog asset credit line for the game icon."
+  },
+  "about_asset_primary_font": {
+    "message": "Primary font: VT323 by Peter Hull (SIL Open Font License).",
+    "description": "About dialog asset credit line for the primary font."
+  },
+  "about_asset_secondary_font": {
+    "message": "Secondary font: Victor Mono by Rune Bjørnerås (SIL Open Font License).",
+    "description": "About dialog asset credit line for the secondary font."
+  },
+  "about_asset_emojis": {
+    "message": "All emojis are from OpenMoji.org (CC BY-SA 4.0).",
+    "description": "About dialog asset credit line for emojis."
+  },
+  "about_asset_shutdown": {
+    "message": "Image in the \"YOU GOT REBOOTED!\" dialog is by Aleksandar Cvetanović (CC0).",
+    "description": "About dialog asset credit line for the shutdown image."
+  },
+  "hotkeys_title": {
+    "message": "Hotkeys",
+    "description": "Hotkeys dialog title."
+  },
+  "hotkeys_explanation": {
+    "message": "Step up your game by using these hotkeys:",
+    "description": "Hotkeys dialog introduction."
+  },
+  "hotkeys_key_spacebar": {
+    "message": "SPACEBAR",
+    "description": "Hotkeys dialog key label for spacebar."
+  },
+  "hotkeys_key_1_9": {
+    "message": "1-9",
+    "description": "Hotkeys dialog key label for the number keys 1 through 9."
+  },
+  "hotkeys_key_0": {
+    "message": "0",
+    "description": "Hotkeys dialog key label for the zero key."
+  },
+  "hotkeys_key_shift_1_6": {
+    "message": "SHIFT + 1-6",
+    "description": "Hotkeys dialog key label for shift plus 1 through 6."
+  },
+  "hotkeys_key_shift_click": {
+    "message": "SHIFT + Click",
+    "description": "Hotkeys dialog key label for shift-click."
+  },
+  "hotkeys_key_s": {
+    "message": "S",
+    "description": "Hotkeys dialog key label for the S key."
+  },
+  "hotkeys_desc_io": {
+    "message": "Process I/O events",
+    "description": "Hotkeys dialog description for processing I/O events."
+  },
+  "hotkeys_desc_remove_1_9": {
+    "message": "Remove process from a CPU between #1 and #9",
+    "description": "Hotkeys dialog description for removing a process from CPUs 1 to 9."
+  },
+  "hotkeys_desc_remove_10": {
+    "message": "Remove process from CPU #10",
+    "description": "Hotkeys dialog description for removing a process from CPU 10."
+  },
+  "hotkeys_desc_remove_11_16": {
+    "message": "Remove process from a CPU between #11 and #16",
+    "description": "Hotkeys dialog description for removing a process from CPUs 11 to 16."
+  },
+  "hotkeys_desc_swap_row": {
+    "message": "Swap a whole row of memory pages at once",
+    "description": "Hotkeys dialog description for swapping an entire memory row."
+  },
+  "hotkeys_desc_sort_processes": {
+    "message": "Sort Processes (once Sort button is available)",
+    "description": "Hotkeys dialog description for sorting processes."
+  },
+  "settings_title": {
+    "message": "Custom Settings",
+    "description": "Custom settings dialog title."
+  },
+  "settings_num_cpus": {
+    "message": "# CPUs",
+    "description": "Custom settings label for the CPU count."
+  },
+  "settings_num_processes_at_startup": {
+    "message": "# Processes at startup",
+    "description": "Custom settings label for the number of startup processes."
+  },
+  "settings_max_processes": {
+    "message": "Max # Processes",
+    "description": "Custom settings label for the process limit."
+  },
+  "settings_num_ram_rows": {
+    "message": "# RAM Rows",
+    "description": "Custom settings label for the number of RAM rows."
+  },
+  "settings_swap_latency": {
+    "message": "Swap Latency",
+    "description": "Custom settings label for swap delay."
+  },
+  "settings_parallel_swaps": {
+    "message": "Parallel Swaps",
+    "description": "Custom settings label for parallel swaps."
+  },
+  "settings_new_process_probability": {
+    "message": "New Process Probability",
+    "description": "Custom settings label for new process probability."
+  },
+  "settings_priority_process_probability": {
+    "message": "Priority Process Probability",
+    "description": "Custom settings label for priority process probability."
+  },
+  "settings_io_probability": {
+    "message": "I/O Probability",
+    "description": "Custom settings label for I/O probability."
+  },
+  "settings_graceful_termination": {
+    "message": "Enable Graceful Termination",
+    "description": "Custom settings label for graceful termination."
+  },
+  "game_over_rebooted": {
+    "message": "YOU GOT REBOOTED!",
+    "description": "Game over modal title."
+  },
+  "game_over_uptime": {
+    "message": "UPTIME: $uptime$",
+    "description": "Game over modal uptime line.",
+    "placeholders": {
+      "uptime": {
+        "content": "$uptime$",
+        "example": "00:42"
+      }
+    }
+  },
+  "game_over_score": {
+    "message": "SCORE: $score$",
+    "description": "Game over modal score line.",
+    "placeholders": {
+      "score": {
+        "content": "$score$",
+        "example": "123"
+      }
+    }
+  },
   "hud_score": {
     "message": "Score: $score$",
     "description": "HUD score label showing the current score.",
@@ -18,6 +252,16 @@
       "score": {
         "content": "$score$",
         "example": "123"
+      }
+    }
+  },
+  "hud_uptime": {
+    "message": "Uptime: $uptime$",
+    "description": "HUD uptime label showing the current uptime.",
+    "placeholders": {
+      "uptime": {
+        "content": "$uptime$",
+        "example": "00:42"
       }
     }
   },
@@ -30,5 +274,119 @@
         "example": "42"
       }
     }
+  },
+  "hud_io_events": {
+    "message": "I/O EVENTS ($count$)",
+    "description": "I/O queue label showing the number of queued events.",
+    "placeholders": {
+      "count": {
+        "content": "$count$",
+        "example": "3"
+      }
+    }
+  },
+  "how_to_play_intro_1": {
+    "message": "In this game, you are the operating system of a computer.",
+    "description": "How to Play page 1 line 1."
+  },
+  "how_to_play_intro_2": {
+    "message": "You have to manage processes, memory, and input/output (I/O) events.",
+    "description": "How to Play page 1 line 2."
+  },
+  "how_to_play_cpus": {
+    "message": "At the top of the screen, you can see your CPUs.",
+    "description": "How to Play page 2 text."
+  },
+  "how_to_play_idle_processes": {
+    "message": "Under your CPUs, you have the list of your idle processes.",
+    "description": "How to Play page 3 text."
+  },
+  "how_to_play_assign_idle_process": {
+    "message": "You can click on an idle process to assign it to an available CPU.",
+    "description": "How to Play page 4 text."
+  },
+  "how_to_play_remove_running_process": {
+    "message": "The same way, you can click on a running process to remove it from its CPU.",
+    "description": "How to Play page 5 text."
+  },
+  "how_to_play_starvation_1": {
+    "message": "Over time, idle processes go through 6 starvation levels. Each starvation level is represented by a different color and emoji.",
+    "description": "How to Play page 6 line 1."
+  },
+  "how_to_play_starvation_2": {
+    "message": "Assigning a process to a CPU allows it to go back to the first starvation level after a certain time.",
+    "description": "How to Play page 6 line 2."
+  },
+  "how_to_play_priority_1": {
+    "message": "Some processes have a crown emoji. These are priority processes.",
+    "description": "How to Play page 7 line 1."
+  },
+  "how_to_play_priority_2": {
+    "message": "Priority processes require more CPU time. When idle, they go through starvation levels faster than normal processes.",
+    "description": "How to Play page 7 line 2."
+  },
+  "how_to_play_starvation_longest_1": {
+    "message": "Starvation levels help you know which processes have been idle the longest. When a process stays idle for too long,",
+    "description": "How to Play page 8 line 1."
+  },
+  "how_to_play_starvation_longest_2": {
+    "message": "the user becomes impatient and kills it. Your job is to avoid this by swapping processes in and out of CPUs.",
+    "description": "How to Play page 8 line 2."
+  },
+  "how_to_play_graceful_termination": {
+    "message": "A process can also terminate gracefully. In that case, you can simply remove it by clicking on it.",
+    "description": "How to Play page 9 text."
+  },
+  "how_to_play_blocked_1": {
+    "message": "Sometimes, a running process becomes blocked because it is waiting for an I/O event.",
+    "description": "How to Play page 10 line 1."
+  },
+  "how_to_play_blocked_2": {
+    "message": "Blocked processes waste CPU time. It is a good idea to remove them from their CPU until they are unblocked.",
+    "description": "How to Play page 10 line 2."
+  },
+  "how_to_play_io_bar_1": {
+    "message": "When you have blocked processes, watch the I/O event bar.",
+    "description": "How to Play page 11 line 1."
+  },
+  "how_to_play_io_bar_2": {
+    "message": "Make sure to click on it when it has events, otherwise your blocked processes will stay blocked until they starve.",
+    "description": "How to Play page 11 line 2."
+  },
+  "how_to_play_memory_1": {
+    "message": "You also have to manage memory! Processes create memory pages when they run.",
+    "description": "How to Play page 12 line 1."
+  },
+  "how_to_play_memory_2": {
+    "message": "Pages that are currently in use appear in white. Currently unused pages appear in grey.",
+    "description": "How to Play page 12 line 2."
+  },
+  "how_to_play_disk_1": {
+    "message": "Sometimes, you will run out of RAM and new pages will be written on disk.",
+    "description": "How to Play page 13 line 1."
+  },
+  "how_to_play_disk_2": {
+    "message": "You can move pages between RAM and disk by clicking on them. A small delay will be involved.",
+    "description": "How to Play page 13 line 2."
+  },
+  "how_to_play_page_swap_1": {
+    "message": "Processes can only use pages from RAM. A process will blink if trying to use pages that are on disk.",
+    "description": "How to Play page 14 line 1."
+  },
+  "how_to_play_page_swap_2": {
+    "message": "This is when you need to swap pages! The pages that the process is trying to access will also blink.",
+    "description": "How to Play page 14 line 2."
+  },
+  "how_to_play_swap_needed": {
+    "message": "If you don't swap a process' pages when needed, the process will eventually starve and get killed.",
+    "description": "How to Play page 15 text."
+  },
+  "how_to_play_reboot_1": {
+    "message": "Once the number of killed processes reaches 10, the user gets really angry and reboots you.",
+    "description": "How to Play page 16 line 1."
+  },
+  "how_to_play_reboot_2": {
+    "message": "The game is then over. Your goal is to survive as long as possible without getting rebooted!",
+    "description": "How to Play page 16 line 2."
   }
 }

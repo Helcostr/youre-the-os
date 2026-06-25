@@ -125,3 +125,6 @@ class I18N:
         except ImportError:
             return
         TEXT_CACHE.clear()
+
+
+I18N_INSTANCE = I18N()

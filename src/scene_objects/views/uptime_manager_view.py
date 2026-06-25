@@ -1,4 +1,6 @@
 from engine.drawable import Drawable
+from i18n import I18N_INSTANCE
+from text_cache import TEXT_CACHE
 from ui.color import Color
 from ui.fonts import FONT_PRIMARY_MEDIUM
 
@@ -8,21 +10,19 @@ class UptimeManagerView(Drawable):
         self._uptime_manager = uptime_manager
         super().__init__()
 
+    def _text(self) -> str:
+        return I18N_INSTANCE.t("hud_uptime", uptime=self._uptime_manager.uptime_text)
+
     @property
     def width(self):
-        return FONT_PRIMARY_MEDIUM.size(
-            'Uptime : ' + self._uptime_manager.uptime_text)[0]
+        return FONT_PRIMARY_MEDIUM.size(self._text())[0]
 
     @property
     def height(self):
-        return FONT_PRIMARY_MEDIUM.size(
-            'Uptime : ' + self._uptime_manager.uptime_text)[1]
+        return FONT_PRIMARY_MEDIUM.size(self._text())[1]
 
     def draw(self, surface):
         surface.blit(
-            FONT_PRIMARY_MEDIUM.render(
-                'Uptime : ' +
-                self._uptime_manager.uptime_text,
-                False,
-                Color.WHITE),
-            (self.x, self.y))
+            TEXT_CACHE.render(FONT_PRIMARY_MEDIUM, self._text(), Color.WHITE, False),
+            (self.x, self.y),
+        )

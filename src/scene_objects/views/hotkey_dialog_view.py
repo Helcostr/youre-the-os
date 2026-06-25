@@ -1,4 +1,6 @@
 from engine.modal_view import ModalView
+from i18n import I18N_INSTANCE
+from text_cache import TEXT_CACHE
 from ui.color import Color
 from ui.fonts import FONT_PRIMARY_XXLARGE, FONT_SECONDARY_SMALL
 
@@ -8,59 +10,86 @@ class HotkeyDialogView(ModalView):
         self.dialog = dialog
         super().__init__()
 
-        self._title_text = FONT_PRIMARY_XXLARGE.render(
-            'Hotkeys', True, Color.WHITE)
-
-        self._explanation_text = FONT_SECONDARY_SMALL.render(
-            'Step up your game by using these hotkeys:', True, Color.WHITE)
+        self._title_text = TEXT_CACHE.render(
+            FONT_PRIMARY_XXLARGE, I18N_INSTANCE.t("hotkeys_title"), Color.WHITE
+        )
+        self._explanation_text = TEXT_CACHE.render(
+            FONT_SECONDARY_SMALL,
+            I18N_INSTANCE.t("hotkeys_explanation"),
+            Color.WHITE,
+        )
 
         self._binding_keys = [
-            FONT_SECONDARY_SMALL.render('SPACEBAR', True, Color.WHITE),
-            FONT_SECONDARY_SMALL.render('1-9', True, Color.WHITE),
-            FONT_SECONDARY_SMALL.render('0', True, Color.WHITE),
-            FONT_SECONDARY_SMALL.render('SHIFT + 1-6', True, Color.WHITE),
-            FONT_SECONDARY_SMALL.render('SHIFT + Click', True, Color.WHITE),
-            FONT_SECONDARY_SMALL.render('S', True, Color.WHITE),
+            TEXT_CACHE.render(
+                FONT_SECONDARY_SMALL,
+                I18N_INSTANCE.t("hotkeys_key_spacebar"),
+                Color.WHITE,
+            ),
+            TEXT_CACHE.render(
+                FONT_SECONDARY_SMALL, I18N_INSTANCE.t("hotkeys_key_1_9"), Color.WHITE
+            ),
+            TEXT_CACHE.render(
+                FONT_SECONDARY_SMALL, I18N_INSTANCE.t("hotkeys_key_0"), Color.WHITE
+            ),
+            TEXT_CACHE.render(
+                FONT_SECONDARY_SMALL,
+                I18N_INSTANCE.t("hotkeys_key_shift_1_6"),
+                Color.WHITE,
+            ),
+            TEXT_CACHE.render(
+                FONT_SECONDARY_SMALL,
+                I18N_INSTANCE.t("hotkeys_key_shift_click"),
+                Color.WHITE,
+            ),
+            TEXT_CACHE.render(
+                FONT_SECONDARY_SMALL, I18N_INSTANCE.t("hotkeys_key_s"), Color.WHITE
+            ),
         ]
 
         self._binding_explanations = [
-            FONT_SECONDARY_SMALL.render(
-                'Process I/O events',
-                True,
-                Color.WHITE),
-            FONT_SECONDARY_SMALL.render(
-                'Remove process from a CPU between #1 and #9',
-                True,
-                Color.WHITE),
-            FONT_SECONDARY_SMALL.render(
-                'Remove process from CPU #10',
-                True,
-                Color.WHITE),
-            FONT_SECONDARY_SMALL.render(
-                'Remove process from a CPU between #11 and #16',
-                True,
-                Color.WHITE),
-            FONT_SECONDARY_SMALL.render(
-                'Swap a whole row of memory pages at once',
-                True,
-                Color.WHITE),
-            FONT_SECONDARY_SMALL.render(
-                'Sort Processes (once Sort button is available)',
-                True,
-                Color.WHITE),
+            TEXT_CACHE.render(
+                FONT_SECONDARY_SMALL, I18N_INSTANCE.t("hotkeys_desc_io"), Color.WHITE
+            ),
+            TEXT_CACHE.render(
+                FONT_SECONDARY_SMALL,
+                I18N_INSTANCE.t("hotkeys_desc_remove_1_9"),
+                Color.WHITE,
+            ),
+            TEXT_CACHE.render(
+                FONT_SECONDARY_SMALL,
+                I18N_INSTANCE.t("hotkeys_desc_remove_10"),
+                Color.WHITE,
+            ),
+            TEXT_CACHE.render(
+                FONT_SECONDARY_SMALL,
+                I18N_INSTANCE.t("hotkeys_desc_remove_11_16"),
+                Color.WHITE,
+            ),
+            TEXT_CACHE.render(
+                FONT_SECONDARY_SMALL,
+                I18N_INSTANCE.t("hotkeys_desc_swap_row"),
+                Color.WHITE,
+            ),
+            TEXT_CACHE.render(
+                FONT_SECONDARY_SMALL,
+                I18N_INSTANCE.t("hotkeys_desc_sort_processes"),
+                Color.WHITE,
+            ),
         ]
 
     @ModalView.x.setter
     def x(self, value):
         self._x = value
-        self.dialog.close_button.view.x = self.x + (
-            self.width - self.dialog.close_button.view.width) / 2
+        self.dialog.close_button.view.x = (
+            self.x + (self.width - self.dialog.close_button.view.width) / 2
+        )
 
     @ModalView.y.setter
     def y(self, value):
         self._y = value
         self.dialog.close_button.view.y = (
-            self.y + self.height - self.dialog.close_button.view.height - 40)
+            self.y + self.height - self.dialog.close_button.view.height - 40
+        )
 
     @property
     def width(self):
@@ -73,12 +102,16 @@ class HotkeyDialogView(ModalView):
     def draw_content(self, surface):
         y = self.y + 40
 
-        surface.blit(self._title_text, (self.x + (self.width -
-                     self._title_text.get_width()) / 2, self.y + 30))
+        surface.blit(
+            self._title_text,
+            (self.x + (self.width - self._title_text.get_width()) / 2, self.y + 30),
+        )
 
         y += self._title_text.get_height() + 20
-        surface.blit(self._explanation_text, (self.x +
-                     (self.width - self._explanation_text.get_width()) / 2, y))
+        surface.blit(
+            self._explanation_text,
+            (self.x + (self.width - self._explanation_text.get_width()) / 2, y),
+        )
 
         y += self._explanation_text.get_height() + 40
         first_key_y = y
